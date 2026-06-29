@@ -1,0 +1,35 @@
+{
+	"schemaVersion": 1,
+	"id": "beacon-blocker",
+	"version": "${version}",
+	"name": "Beacon Blocker",
+	"description": "ALlows capping the rendering of the beacon beam by using tinted glass, and optionally capping the beacon effects at the same height.",
+	"authors": [
+		"lazylyrics"
+	],
+	"contact": {},
+	"license": "MIT",
+	"icon": "assets/beacon-blocker/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.lazylyrics.beaconblocker.BeaconBlocker"
+		],
+		"client": [
+			"com.lazylyrics.beaconblocker.client.BeaconBlockerClient"
+		]
+	},
+	"mixins": [
+		"beacon-blocker.mixins.json",
+		{
+			"config": "beacon-blocker.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": "~26.2",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
