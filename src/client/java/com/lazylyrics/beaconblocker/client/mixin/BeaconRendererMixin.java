@@ -95,7 +95,7 @@ public class BeaconRendererMixin {
             int beamStart,
             int height,
             int color,
-            @Local(argsOnly = true) BeaconRenderState state) {
+            @Local(name = "state") BeaconRenderState state) {
 
         int cap = ((BeaconRenderStateCap) state).beaconblocker_getCapHeight();
 
