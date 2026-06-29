@@ -3,7 +3,7 @@
 	"id": "beacon-blocker",
 	"version": "${version}",
 	"name": "Beacon Blocker",
-	"description": "ALlows capping the rendering of the beacon beam by using tinted glass, and optionally capping the beacon effects at the same height.",
+	"description": "Allows capping the rendering of the beacon beam by using tinted glass, and optionally capping the beacon effects at the same height.",
 	"authors": [
 		"lazylyrics"
 	],
