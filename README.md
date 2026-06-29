@@ -10,7 +10,6 @@ Optionally, you can also cap the effect range at the tinted glass height, so pla
 
 - Minecraft 26.2
 - Fabric Loader 0.19.3+
-- Fabric API 0.153.0+26.2
 
 ## Installation
 
